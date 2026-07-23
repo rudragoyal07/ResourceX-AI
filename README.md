@@ -2,7 +2,7 @@
 > **Where Emergency Resources Flow & Grow**  
 > An Intelligent Resource Matchmaking & Logistics Coordination Network designed to optimize disaster relief and emergency supplies routing.
 
-🌐 **Live Deployed App:** [https://resource-x-ai.vercel.app/](https://resource-x-ai.vercel.app/)
+🌐 **Live Deployed App:** [https://resourcexai.netlify.app/](https://resourcexai.netlify.app/)
 
 ---
 
