@@ -55,7 +55,7 @@ In times of crisis (natural disasters, pandemics, or localized accidents), medic
 ## 🛠️ Technical Stack
 The platform is built using modern, fast, and light-weight technologies to ensure high performance and accessibility:
 
-* **Core Framework:** [Next.js 15](https://nextjs.org/) (React 19) inside a Server/Client structure.
+* **Core Framework:** [Next.js 16](https://nextjs.org/) (React 19) inside a Server/Client structure.
 * **Styling & Layout:** [Tailwind CSS v4](https://tailwindcss.com/) with a custom sky-blue and white card theme, dynamic gradients, and modern premium animations.
 * **Interactive Maps:** [Leaflet](https://leafletjs.com/) and [React-Leaflet](https://react-leaflet.js.org/) for rendering geographic coordinates and route lines.
 * **Animations:** [Framer Motion](https://www.framer.com/motion/) for smooth modal transitions, profile popovers, and slide-up assistant widgets.
@@ -63,6 +63,50 @@ The platform is built using modern, fast, and light-weight technologies to ensur
 
 ---
 
+## 📦 Getting Started
+
+### Prerequisites
+
+Install [Node.js](https://nodejs.org/) 20.9.0 or later with npm. Check your version with `node --version`.
+
+### Installation
+
+Clone the repository and install its dependencies.
+
+```bash
+# Clone the repository
+git clone https://github.com/rudragoyal07/ResourceX-AI.git
+
+# Enter the project directory
+cd ResourceX-AI
+
+# Install the versions in package-lock.json
+npm ci
+```
+
+### Running Locally
+
+Launch the local development server.
+
+```bash
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) in your browser to view the application.
+
+### Building for Production
+
+Stop the development server with `Ctrl+C` before you create an optimized production build.
+
+```bash
+# Build the application
+npm run build
+
+# Start the production server
+npm start
+```
+
+---
 
 ## 💎 Design System & Aesthetic Customization
 The application adopts a **premium sky blue and white card** visual language:
